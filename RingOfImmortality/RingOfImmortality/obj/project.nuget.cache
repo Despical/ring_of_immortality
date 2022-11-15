@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "CyaRH0abvtE3AqNfUlcbpbQhLNAknWescP9uFDsM95Rty0GzGkqtAzOUtyE6S4Musuw70xAuuaYMnDCWSa80HQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\pc\\source\\repos\\RingOfImmortality\\RingOfImmortality\\RingOfImmortality.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pc\\.nuget\\packages\\pathoschild.stardew.modbuildconfig\\4.0.1\\pathoschild.stardew.modbuildconfig.4.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

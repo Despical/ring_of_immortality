@@ -1,0 +1,12 @@
+C:\Users\pc\source\repos\RingOfImmortality\RingOfImmortality\bin\Debug\net5.0\RingOfImmortality.deps.json
+C:\Users\pc\source\repos\RingOfImmortality\RingOfImmortality\bin\Debug\net5.0\RingOfImmortality.dll
+C:\Users\pc\source\repos\RingOfImmortality\RingOfImmortality\bin\Debug\net5.0\RingOfImmortality.pdb
+C:\Users\pc\source\repos\RingOfImmortality\RingOfImmortality\bin\Debug\net5.0\SpaceCore.dll
+C:\Users\pc\source\repos\RingOfImmortality\RingOfImmortality\obj\Debug\net5.0\RingOfImmortality.csproj.AssemblyReference.cache
+C:\Users\pc\source\repos\RingOfImmortality\RingOfImmortality\obj\Debug\net5.0\RingOfImmortality.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\source\repos\RingOfImmortality\RingOfImmortality\obj\Debug\net5.0\RingOfImmortality.AssemblyInfoInputs.cache
+C:\Users\pc\source\repos\RingOfImmortality\RingOfImmortality\obj\Debug\net5.0\RingOfImmortality.AssemblyInfo.cs
+C:\Users\pc\source\repos\RingOfImmortality\RingOfImmortality\obj\Debug\net5.0\RingOfImmortality.csproj.CoreCompileInputs.cache
+C:\Users\pc\source\repos\RingOfImmortality\RingOfImmortality\obj\Debug\net5.0\RingOfImmortality.csproj.CopyComplete
+C:\Users\pc\source\repos\RingOfImmortality\RingOfImmortality\obj\Debug\net5.0\RingOfImmortality.dll
+C:\Users\pc\source\repos\RingOfImmortality\RingOfImmortality\obj\Debug\net5.0\RingOfImmortality.pdb
